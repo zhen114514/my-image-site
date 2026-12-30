@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'photos/**'
+      - 'photos_nsfw/**'
   workflow_dispatch:
 
 permissions:
