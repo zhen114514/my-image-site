@@ -11,7 +11,20 @@
     <h1>图片库</h1>
     <p class="sub">点击图片就可以下载原图啦owo， 因为没钱买域名和仓库，所以加载的会比较慢，还请理解qwq</p>
   </header>
+
   <main id="gallery"></main>
+
+  <section id="sensitive-section">
+    <button id="sensitive-toggle" class="collapse-header" aria-expanded="false" aria-controls="sensitive-body">
+      <span class="arrow">▶</span>
+      <span>更多图片（可能引起不适）</span>
+    </button>
+    <div id="sensitive-body">
+      <p class="sensitive-warning">以下内容可能会引起不适orz</p>
+      <div id="sensitive-gallery"></div>
+    </div>
+  </section>
+
   <script src="app.js"></script>
 </body>
 </html>
