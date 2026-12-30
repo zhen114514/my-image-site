@@ -32,6 +32,12 @@
       "size": 8601351
     }
   ],
-  "sensitive_count": 0,
-  "sensitive": []
+  "sensitive_count": 1,
+  "sensitive": [
+    {
+      "name": "公告.jpg",
+      "url": "photos_nsfw/%E5%85%AC%E5%91%8A.jpg",
+      "size": 12227
+    }
+  ]
 }
